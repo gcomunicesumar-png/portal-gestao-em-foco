@@ -1,0 +1,6 @@
+{
+  "name": "Gestão em Foco - Portal Integrado de Gestão Comercial",
+  "description": "Portal Integrado de Gestão Comercial com jornada acadêmica, oficinas práticas, blog de debates, pílulas de aprendizagem, simulado interativo ENADE e eventos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
